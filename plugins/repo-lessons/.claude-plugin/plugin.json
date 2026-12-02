@@ -1,0 +1,9 @@
+{
+  "name": "repo-lessons",
+  "version": "0.1.0",
+  "description": "Turn a talk, video, podcast, screenshot or transcript into lessons for the repo you are in. Runs locally.",
+  "author": {
+    "name": "Mike Reining"
+  },
+  "license": "MIT"
+}

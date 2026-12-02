@@ -1,0 +1,16 @@
+{
+  "name": "mike-reining",
+  "owner": {
+    "name": "Mike Reining"
+  },
+  "metadata": {
+    "description": "Turn a talk, video, podcast, screenshot or transcript into lessons for the repo you are in. Runs locally."
+  },
+  "plugins": [
+    {
+      "name": "repo-lessons",
+      "source": "./plugins/repo-lessons",
+      "description": "Turn a talk, video, podcast, screenshot or transcript into lessons for the repo you are in. Runs locally."
+    }
+  ]
+}
